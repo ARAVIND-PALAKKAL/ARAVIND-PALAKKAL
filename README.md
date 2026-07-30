@@ -19,6 +19,7 @@ Building autonomous systems that move, sense, and decide.
 | Project | What it does | Stack |
 |---|---|---|
 | [Warehouse AMR](https://github.com/ARAVIND-PALAKKAL/ros2_logistics_amr) | Autonomous mobile robot with SLAM-based mapping and Nav2 navigation | ROS2, Gazebo, Docker |
+| [Pick-and-Place Vision](https://github.com/ARAVIND-PALAKKAL/pick-and-place-vision) | Part detection + pick-pose estimation for robotic pick-and-place; benchmarks classical CV vs YOLOv8 | OpenCV, YOLOv8 (Ultralytics), NumPy |
 | [Energy-forecasting-classical-vs-deeplearning](https://github.com/ARAVIND-PALAKKAL/energy-forecasting-projects) | Classical Learning VS Deep Learning | Pandas, Numpy, Sklearn, torch |
 | [Energy-load-forecasting-multivariate](https://github.com/ARAVIND-PALAKKAL/energy-load-forecasting-multivariate) | Multivariate LSTM with Weather Covariates | Pandas, Numpy, Sklearn, torch |
 | [Energy-forecasting-foundation-models](https://github.com/ARAVIND-PALAKKAL/energy-forecasting-foundation-models) | Foundation Model Benchmark | Pandas, Numpy, Sklearn, torch |
