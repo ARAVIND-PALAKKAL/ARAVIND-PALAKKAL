@@ -18,6 +18,8 @@ Building autonomous systems that move, sense, and decide.
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Markerless 6D Pose](https://github.com/ARAVIND-PALAKKAL/pose6d) | Stereo depth to full 6D object pose with no markers; 0.86 accuracy over 50 scenes, 105 tests, 10/10 planted faults caught | Python, OpenCV, SciPy |
+| [VR Robot Digital Twin](https://github.com/ARAVIND-PALAKKAL/vr-robot-twin) | URDF parser and forward kinematics as an engine-independent library, driven live in a VR headset; 50 tests, validated to 1e-10 | C# / .NET 8, Unity, OpenXR |
 | [Warehouse AMR](https://github.com/ARAVIND-PALAKKAL/ros2_logistics_amr) | Autonomous mobile robot with SLAM-based mapping and Nav2 navigation | ROS2, Gazebo, Docker |
 | [Pick-and-Place Vision](https://github.com/ARAVIND-PALAKKAL/pick-and-place-vision) | Part detection + pick-pose estimation for robotic pick-and-place; benchmarks classical CV vs YOLOv8 | OpenCV, YOLOv8 (Ultralytics), NumPy |
 | [SD40-2 RAG Assistant](https://github.com/ARAVIND-PALAKKAL/rag-automotive-qa) | RAG pipeline for natural language querying over a 416-page technical manual; 100% answer rate across 50 test queries, 3.25s avg response time | LangChain, FAISS, Ollama, Streamlit |
